@@ -1,0 +1,18 @@
+/* ── 1. GLOBAL FONT FLOOR: nothing below 0.75rem (12px) readable ────────── */
+:root {
+  --font-min: 0.75rem;
+}
+.badge, .small, .eyebrow, .phase-chip, .lesson-step-chip,
+.robust-chip, .tab-helper, .quiz-progress, .nav-title,
+.student-identity-note, .profile-meta, .config-note,
+.otp-hint, .login-note, .form-group label,
+.material-type-chip, .academy-about-eyebrow,
+.final-cert-chip, .level-visual-caption,
+.lx-flow-note, .level3-flow-note, .level2-flow-note,
+.level1-flow-note, .cert-option p, .submit-status,
+.timeline-item, .pro-card-tags span, .pro-eyebrow,
+.academy-section-kicker, .landing-pill {
+  font-size: max(var(--font-min), 0.76rem) !important;
+}
+.module-btn { font-size: max(var(--font-min), 0.83rem) !important; }
+body { font-size: 1rem; }
